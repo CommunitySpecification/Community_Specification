@@ -88,7 +88,7 @@ body:
       options:
         - label: The FOCUS WG has approved this convention, as recorded in the decision record above.
           required: true
-        - label: The convention is within the focus.* namespace and the repository Scope (02-scope.md).
+        - label: The convention is within the focus.* namespace and the repository Scope (2._Scope.md).
           required: true
         - label: FOCUS requirements are cited by version and requirement ID, or a companion specification by name, version and decision record, not copied.
           required: true

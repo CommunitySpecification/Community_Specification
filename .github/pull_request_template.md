@@ -37,7 +37,7 @@ Closes #
 
 ## Submitter checklist
 
-- [ ] The change is within the `focus.*` namespace and the [Scope](https://github.com/FinOps-Open-Cost-and-Usage-Spec/focus-otel-semconv/blob/main/02-scope.md).
+- [ ] The change is within the `focus.*` namespace and the [Scope](https://github.com/FinOps-Open-Cost-and-Usage-Spec/focus-otel-semconv/blob/main/2._Scope.md).
 - [ ] FOCUS requirements are cited by version and requirement ID, or a FOCUS WG-approved companion specification by name, version and decision record, not copied.
 - [ ] Any reviewer suggestions adopted are written in my own words, not copied from the reviewer's text.
 - [ ] No registered convention is deleted or reused (deprecation only).
@@ -52,4 +52,4 @@ Closes #
 
 <!-- Required. Do not edit the wording of this checkbox: the automated check looks for this exact text. -->
 
-- [ ] I confirm that this contribution is made under the [Community Specification Contributor License Agreement](https://github.com/FinOps-Open-Cost-and-Usage-Spec/focus-otel-semconv/blob/main/00-contributor-license-agreement.md), and that I am authorized to make it, including on behalf of my employer where applicable.
+- [ ] I confirm that this contribution is made under the [Community Specification Contributor License Agreement](https://github.com/FinOps-Open-Cost-and-Usage-Spec/focus-otel-semconv/blob/main/0._CS_Contributor_License_Agreement.md), and that I am authorized to make it, including on behalf of my employer where applicable.

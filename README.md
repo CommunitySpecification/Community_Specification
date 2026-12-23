@@ -32,13 +32,15 @@ Organizations that want to take part in FOCUS more broadly are encouraged to bec
 
 ## Terminology
 
-The terms used in this repository are defined in [Terminology](02-scope.md#terminology).
+The terms used in this repository are defined in [Terminology](2._Scope.md#terminology).
 
 ## Scope
 
 This registry covers the `focus.*` namespace only. Conventions in any other namespace are out of scope and will not be registered here.
 
-The full Scope is in [02-scope.md](02-scope.md). That file is the "Scope.md" that the Community Specification License (§9.13) refers to, and it sets the limits of the patent commitments made under that License.
+The full Scope is in [2._Scope.md](2._Scope.md). That file is the "Scope.md" that the Community Specification License (§9.13) refers to, and it sets the limits of the patent commitments made under that License.
+
+The Community Specification documents use the file names of its [V1.1 release](https://github.com/CommunitySpecification/Community_Specification/tree/V1.1). Where those documents refer to a file by a plain name, a short pointer file with that name links to the file used here: [Scope.md](Scope.md) to [2._Scope.md](2._Scope.md), [Notices.md](Notices.md) and [Notice.md](Notice.md) to [3._Notices.md](3._Notices.md), and [Governance.md](Governance.md) to [5._Governance.md](5._Governance.md). The pointer files add nothing to the documents they link to.
 
 ## How a `focus.*` convention is registered
 
@@ -127,18 +129,18 @@ All issues are opened through one of the following forms. Blank issues are disab
 | [Convention proposal](.github/ISSUE_TEMPLATE/02-convention-proposal.yaml) | Anyone | Suggest a new `focus.*` convention for the FOCUS WG to consider | `proposal` | `Proposal:` |
 | [Discussion or question](.github/ISSUE_TEMPLATE/03-discussion.yaml) | Anyone | Questions, editorial or repository problems, and governance or process topics | `discussion` | `Discussion:` |
 
-These forms follow the three issue types in the [Contribution Policy](06-contributing.md) (§1.1.1). Registration issues opened by anyone other than a FOCUS Submitter will be closed and can be resubmitted as a Convention proposal.
+These forms follow the three issue types in the [Contribution Policy](6._Contributing.md) (§1.1.1). Registration issues opened by anyone other than a FOCUS Submitter will be closed and can be resubmitted as a Convention proposal.
 
-Code of Conduct concerns should not be raised in a public issue. Contact the people listed in [03-notices.md](03-notices.md#code-of-conduct) instead.
+Code of Conduct concerns should not be raised in a public issue. Contact the people listed in [3._Notices.md](3._Notices.md#code-of-conduct) instead.
 
 ## Contributing
 
 This repository does not use a CLA bot. Instead, **every pull request must tick the Contributor License Agreement checkbox** in the pull request template, confirming that:
 
-- the contribution is made under the [Community Specification Contributor License Agreement](00-contributor-license-agreement.md), and
+- the contribution is made under the [Community Specification Contributor License Agreement](0._CS_Contributor_License_Agreement.md), and
 - the contributor is authorized to make it, including on behalf of their employer where applicable.
 
-Pull requests without a ticked checkbox will not be reviewed or merged. The Editor confirms in the approving review that the checkbox was ticked, so the acceptance stays on record after workflow logs expire. By making a Contribution, you agree to the [Community Specification License](01-community-specification-license-v1.md), the [Governance Policy](05-governance.md), the [Contribution Policy](06-contributing.md) and the [Code of Conduct](08-code-of-conduct.md).
+Pull requests without a ticked checkbox will not be reviewed or merged. The Editor confirms in the approving review that the checkbox was ticked, so the acceptance stays on record after workflow logs expire. By making a Contribution, you agree to the [Community Specification License](1._Community_Specification_License-v1.md), the [Governance Policy](5._Governance.md), the [Contribution Policy](6._Contributing.md) and the [Code of Conduct](8._Code_of_Conduct.md).
 
 ### Licensing mode
 
@@ -148,7 +150,7 @@ Meetings, issues and pull requests should make clear which Working Group the act
 
 ### Patent exclusions
 
-A Contributor may exclude Necessary Claims from its patent licensing commitments by issuing an Exclusion Notice within 45 days of the date of that Contribution (Community Specification License §3.1). Exclusion periods are therefore rolling and apply to each Contribution separately. An Exclusion Notice is made by a pull request or commit to [03-notices.md](03-notices.md#exclusions) (License §9.7).
+A Contributor may exclude Necessary Claims from its patent licensing commitments by issuing an Exclusion Notice within 45 days of the date of that Contribution (Community Specification License §3.1). Exclusion periods are therefore rolling and apply to each Contribution separately. An Exclusion Notice is made by a pull request or commit to [3._Notices.md](3._Notices.md#exclusions) (License §9.7).
 
 Each Contributor is responsible for managing and submitting its own Exclusion Notices. The Working Group does not send reminders about remaining exclusion periods, and there is no release-wide IPR review equivalent to the FOCUS WG's.
 
@@ -194,17 +196,17 @@ The Working Group publishes versioned releases of the registry, approved by cons
 
 ## Licensing
 
-- **Specification content.** This includes the `focus.*` convention definitions and their descriptions. It is licensed under the [Community Specification License](01-community-specification-license-v1.md).
+- **Specification content.** This includes the `focus.*` convention definitions and their descriptions. It is licensed under the [Community Specification License](1._Community_Specification_License-v1.md).
 - **Source code.** Any source code in this repository is licensed under the MIT License unless otherwise marked. Supporting tooling, such as Weaver templates and scripts, is kept in a separate repository.
 - If the two licenses conflict, the Community Specification License applies.
 
-See [04-license.md](04-license.md) for details.
+See [4._License.md](4._License.md) for details.
 
 Derivative works based on this registry must credit the FOCUS Semantic Conventions for OpenTelemetry Working Group, including the material's name, version and source (License §1.2). Implementations do not need to give this credit.
 
 ## Notices
 
-Code-of-conduct contacts, implementer license acceptances, withdrawals and patent exclusion notices are recorded in [03-notices.md](03-notices.md).
+Code-of-conduct contacts, implementer license acceptances, withdrawals and patent exclusion notices are recorded in [3._Notices.md](3._Notices.md).
 
 ## Disclaimer
 

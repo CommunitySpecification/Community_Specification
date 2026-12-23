@@ -29,5 +29,5 @@ body:
     attributes:
       label: Confirmations
       options:
-        - label: I agree to follow this project's Code of Conduct (08-code-of-conduct.md).
+        - label: I agree to follow this project's Code of Conduct (8._Code_of_Conduct.md).
           required: true
