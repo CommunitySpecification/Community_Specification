@@ -40,7 +40,7 @@ This registry covers the `focus.*` namespace only. Conventions in any other name
 
 The full Scope is in [2._Scope.md](2._Scope.md). That file is the "Scope.md" that the Community Specification License (§9.13) refers to, and it sets the limits of the patent commitments made under that License.
 
-The Community Specification documents use the file names of its [V1.1 release](https://github.com/CommunitySpecification/Community_Specification/tree/V1.1). Where those documents refer to a file by a plain name, a short pointer file with that name links to the file used here: [Scope.md](Scope.md) to [2._Scope.md](2._Scope.md), [Notices.md](Notices.md) and [Notice.md](Notice.md) to [3._Notices.md](3._Notices.md), and [Governance.md](Governance.md) to [5._Governance.md](5._Governance.md). The pointer files add nothing to the documents they link to.
+The Community Specification documents use the file names of its [V1.1 release](https://github.com/CommunitySpecification/Community_Specification/tree/V1.1). Where those documents refer to "Notices.md", they mean [3._Notices.md](3._Notices.md). For the other files they refer to by a plain name, a short pointer file with that name links to the file used here: [Scope.md](Scope.md) to [2._Scope.md](2._Scope.md), and [Governance.md](Governance.md) to [5._Governance.md](5._Governance.md). The pointer files add nothing to the documents they link to.
 
 ## How a `focus.*` convention is registered
 
